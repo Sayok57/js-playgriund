@@ -308,25 +308,6 @@ document.addEventListener("DOMContentLoaded", () => {
     t16Box.style.animation = 'none';
   })
  })
-  // Задача 17 — Спавн блоков в области
-  const t17Area = document.querySelector('[data-js="t17-area"]');
-
-  // Задача 18 — Движение справа налево
-  const t18Area = document.querySelector('[data-js="t18-area"]');
-
-  // Задача 19 — Случайная высота старта
-  const t19Area = document.querySelector('[data-js="t19-area"]');
-
-  // Задача 20 — Очки за клик
-  const t20Score = document.querySelector('[data-js="t20-score"]');
-  const t20Area = document.querySelector('[data-js="t20-area"]');
-
-  // Задача 21 — Жизни и перезапуск
-  const t21Score = document.querySelector('[data-js="t21-score"]');
-  const t21Lives = document.querySelector('[data-js="t21-lives"]');
-  const t21Area = document.querySelector('[data-js="t21-area"]');
-  const t21GameOver = document.querySelector('[data-js="t21-game-over"]');
-  const t21Restart = document.querySelector('[data-js="t21-restart"]');
   //==========ЗАДАЧА 17==========================
   let gameField1 = document.querySelector('#gameFieldID');
   gameField1.addEventListener('click', () => {
@@ -351,6 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
       console.log("square created!");
     }, 1000)
   }
+  squareSpawn();
   //============ЗАДАЧА 18-21 ===============
   let gameArea = document.querySelector('#gameField21ID');
   let gameState = true;
@@ -407,4 +389,5 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }, 1000)
   }
+  blocksSpawner();
 });
